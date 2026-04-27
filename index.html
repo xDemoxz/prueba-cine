@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>CineNoche - Streaming de Películas</title>
+    <link
+      rel="stylesheet"
+      href="css/style.css"
+    />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="header-container">
+        <div class="logo">
+          <span class="logo-cine">CINE</span>
+          <span class="logo-noche">Noche</span>
+        </div>
+        <nav class="nav">
+          <ul class="nav-list">
+            <li><a href="#inicio">INICIO</a></li>
+            <li><a href="#estrenos">ESTRENOS</a></li>
+            <li><a href="#categorias">CATEGORÍAS</a></li>
+            <li><a href="#galeria">GALERÍA</a></li>
+            <li><a href="#contacto">CONTACTO</a></li>
+          </ul>
+        </nav>
+        <a
+          href="#"
+          class="btn-cta"
+          >SUSCRIBIRSE</a
+        >
+
+        <!-- Menu hamburguesa para móvil -->
+        <input
+          type="checkbox"
+          id="menu-toggle"
+          class="menu-toggle"
+        />
+        <label
+          for="menu-toggle"
+          class="menu-icon"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+        <nav class="nav-mobile">
+          <ul>
+            <li><a href="#inicio">INICIO</a></li>
+            <li><a href="#estrenos">ESTRENOS</a></li>
+            <li><a href="#categorias">CATEGORÍAS</a></li>
+            <li><a href="#galeria">GALERÍA</a></li>
+            <li><a href="#contacto">CONTACTO</a></li>
+            <li>
+              <a
+                href="#"
+                class="btn-mobile"
+                >SUSCRIBIRSE</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section
+      class="hero"
+      id="inicio"
+    >
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>
+          <span class="hero-line1">UNA NOCHE.</span>
+          <span class="hero-line2">MIL PELÍCULAS.</span>
+          <span class="hero-line3">EXPERIENCIAS ÚNICAS.</span>
+        </h1>
+        <p class="hero-subtitle">
+          La plataforma de streaming que despierta tus emociones con el mejor
+          cine.
+        </p>
+        <a
+          href="#"
+          class="btn-hero"
+          >COMENZAR AHORA</a
+        >
+      </div>
+    </section>
+
+    <!-- SECTION ESTRENOS - TABLA -->
+    <section
+      class="estrenos"
+      id="estrenos"
+    >
+      <h2 class="section-title">PRÓXIMOS ESTRENOS</h2>
+      <div class="table-container">
+        <table class="tabla-estrenos">
+          <thead>
+            <tr>
+              <th>FECHA</th>
+              <th>PELÍCULA</th>
+              <th>GÉNERO</th>
+              <th class="hide-mobile">DURACIÓN</th>
+              <th>DESTACADO</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="fecha-badge">17 MAYO</span></td>
+              <td>El Último Horizonte</td>
+              <td>Ciencia Ficción</td>
+              <td class="hide-mobile">2h 15min</td>
+              <td><span class="destacado">Estreno Exclusivo</span></td>
+            </tr>
+            <tr>
+              <td><span class="fecha-badge">24 MAYO</span></td>
+              <td>Corazones en Llamas</td>
+              <td>Romance</td>
+              <td class="hide-mobile">1h 58min</td>
+              <td><span class="destacado">Premiere Mundial</span></td>
+            </tr>
+            <tr>
+              <td><span class="fecha-badge">31 MAYO</span></td>
+              <td>Sombras del Pasado</td>
+              <td>Thriller</td>
+              <td class="hide-mobile">2h 05min</td>
+              <td><span class="destacado">Director Premiado</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION SOBRE -->
+    <section
+      class="sobre"
+      id="sobre"
+    >
+      <div class="sobre-container">
+        <div class="sobre-imagen">
+          <img
+            src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600&h=400&fit=crop"
+            alt="Sala de cine"
+          />
+        </div>
+        <div class="sobre-contenido">
+          <h2>SOBRE CINENOCHE</h2>
+          <p class="sobre-descripcion">
+            CineNoche es tu destino definitivo para el entretenimiento
+            cinematográfico. Una plataforma donde la magia del cine cobra vida
+            cada noche.
+          </p>
+          <div class="sobre-lista">
+            <h3>¿QUÉ ENCONTRARÁS?</h3>
+            <ul>
+              <li>
+                <span class="icono">★</span>
+                Estrenos exclusivos
+              </li>
+              <li>
+                <span class="icono">★</span>
+                Clásicos del cine
+              </li>
+              <li>
+                <span class="icono">★</span>
+                Documentales premiados
+              </li>
+              <li>
+                <span class="icono">★</span>
+                Series originales
+              </li>
+              <li>
+                <span class="icono">★</span>
+                Calidad 4K HDR
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION CATEGORÍAS - GRID -->
+    <section
+      class="categorias"
+      id="categorias"
+    >
+      <h2 class="section-title">CATEGORÍAS</h2>
+      <div class="categorias-grid">
+        <div class="categoria-card">
+          <div class="categoria-icono">🎬</div>
+          <span>ACCIÓN</span>
+        </div>
+        <div class="categoria-card">
+          <div class="categoria-icono">💕</div>
+          <span>ROMANCE</span>
+        </div>
+        <div class="categoria-card">
+          <div class="categoria-icono">👻</div>
+          <span>TERROR</span>
+        </div>
+        <div class="categoria-card">
+          <div class="categoria-icono">😂</div>
+          <span>COMEDIA</span>
+        </div>
+        <div class="categoria-card">
+          <div class="categoria-icono">🚀</div>
+          <span>SCI-FI</span>
+        </div>
+        <div class="categoria-card">
+          <div class="categoria-icono">🎭</div>
+          <span>DRAMA</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION GALERÍA -->
+    <section
+      class="galeria"
+      id="galeria"
+    >
+      <h2 class="section-title">GALERÍA</h2>
+      <div class="galeria-grid">
+        <div class="galeria-item">
+          <img
+            src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400&h=250&fit=crop"
+            alt="Película 1"
+          />
+          <div class="galeria-overlay">
+            <span>Ver Película</span>
+          </div>
+        </div>
+        <div class="galeria-item">
+          <img
+            src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=400&h=250&fit=crop"
+            alt="Película 2"
+          />
+          <div class="galeria-overlay">
+            <span>Ver Película</span>
+          </div>
+        </div>
+        <div class="galeria-item">
+          <img
+            src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=400&h=250&fit=crop"
+            alt="Película 3"
+          />
+          <div class="galeria-overlay">
+            <span>Ver Película</span>
+          </div>
+        </div>
+        <div class="galeria-item">
+          <img
+            src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=400&h=250&fit=crop"
+            alt="Película 4"
+          />
+          <div class="galeria-overlay">
+            <span>Ver Película</span>
+          </div>
+        </div>
+        <div class="galeria-item">
+          <img
+            src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?w=400&h=250&fit=crop"
+            alt="Película 5"
+          />
+          <div class="galeria-overlay">
+            <span>Ver Película</span>
+          </div>
+        </div>
+        <div class="galeria-item">
+          <img
+            src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=400&h=250&fit=crop"
+            alt="Película 6"
+          />
+          <div class="galeria-overlay">
+            <span>Ver Película</span>
+          </div>
+        </div>
+      </div>
+      <div class="galeria-btn-container">
+        <a
+          href="#"
+          class="btn-galeria"
+          >VER MÁS PELÍCULAS</a
+        >
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer
+      class="footer"
+      id="contacto"
+    >
+      <div class="footer-container">
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-cine">CINE</span>
+            <span class="logo-noche">Noche</span>
+          </div>
+          <p>Vive la mejor experiencia cinematográfica desde tu hogar.</p>
+        </div>
+
+        <div class="footer-enlaces">
+          <h4>ENLACES</h4>
+          <ul>
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Estrenos</a></li>
+            <li><a href="#">Categorías</a></li>
+            <li><a href="#">Galería</a></li>
+            <li><a href="#">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-redes">
+          <h4>SÍGUENOS</h4>
+          <div class="redes-iconos">
+            <a
+              href="#"
+              class="red-social"
+              >f</a
+            >
+            <a
+              href="#"
+              class="red-social"
+              >ig</a
+            >
+            <a
+              href="#"
+              class="red-social"
+              >tw</a
+            >
+            <a
+              href="#"
+              class="red-social"
+              >yt</a
+            >
+          </div>
+        </div>
+
+        <div class="footer-newsletter">
+          <h4>NEWSLETTER</h4>
+          <p>Recibe novedades y estrenos</p>
+          <form class="newsletter-form">
+            <input
+              type="email"
+              placeholder="Tu correo electrónico"
+            />
+            <button type="submit">SUSCRIBIRSE</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 CineNoche. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+  </body>
+</html>
